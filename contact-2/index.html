@@ -6,42 +6,98 @@
   <title>Contact - PressWorks Studio</title>
   <link rel="canonical" href="https://pressworksstudio.com/contact-2/">
   <link rel="icon" href="/images/cropped-logo.jpeg">
+  <meta name="theme-color" content="#163f5e">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact - PressWorks Studio">
   <meta property="og:description" content="">
   <meta property="og:url" content="https://pressworksstudio.com/contact-2/">
   <meta property="og:site_name" content="PressWorks Studio">
+  <meta property="og:image" content="https://pressworksstudio.com/images/logo.jpeg">
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/"><img src="/images/logo.jpeg" alt="PressWorks Studio" width="90" height="90"></a>
-      <nav aria-label="Main"><a href="/portfolio/">Portfolio</a><a href="/contact/">Price Guide</a><a href="/contact-2/" aria-current="page">Contact</a></nav>
+      <a class="brand" href="/" aria-label="PressWorks Studio home">
+        <img src="/images/logo-mark.png" alt="" width="246" height="160">
+        <span class="brand-name">PressWorks <em>Studio</em></span>
+      </a>
+      <nav class="site-nav" aria-label="Main"><a href="/portfolio/">Portfolio</a><a href="/contact/">Price Guide</a><a href="/contact-2/" class="nav-cta" aria-current="page">Contact</a></nav>
     </div>
   </header>
-  <main class="wrap">
-    <h1>Contact</h1>
-    <p><a href="mailto:pressworksstudio@gmail.com">pressworksstudio@gmail.com</a></p>
-    <!-- Web3Forms: replace YOUR_ACCESS_KEY with the key emailed to pressworksstudio@gmail.com after signing up at web3forms.com -->
-    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
-      <input type="hidden" name="subject" value="New enquiry from pressworksstudio.com">
-      <input type="hidden" name="from_name" value="PressWorks Studio website">
-      <input type="hidden" name="redirect" value="https://pressworksstudio.com/thanks/">
-      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <fieldset>
-        <legend>Name <span aria-hidden="true">*</span></legend>
-        <div class="row">
-          <label>First<input type="text" name="first_name" required></label>
-          <label>Last<input type="text" name="last_name" required></label>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact</h1>
+        <p class="lede">Please contact us to see if we can help bring your ideas to life.</p>
+      </div>
+    </section>
+    <section class="section section-tight">
+      <div class="wrap contact-grid">
+        <aside class="contact-info">
+          <div class="info-item">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <h2>Email</h2>
+              <p><a href="mailto:pressworksstudio@gmail.com">pressworksstudio@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <div>
+              <h2>Talk to your developer</h2>
+              <p>When you speak with us you will be speaking directly with your developer. No customer service, no AI.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
+            <div>
+              <h2>A clear reply</h2>
+              <p>If you take the time to send us a message we will do everything possible to respond in a timely, clear manner.</p>
+            </div>
+          </div>
+        </aside>
+        <div class="form-card">
+          <!-- Web3Forms: replace YOUR_ACCESS_KEY with the key emailed to pressworksstudio@gmail.com after signing up at web3forms.com -->
+          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+            <input type="hidden" name="subject" value="New enquiry from pressworksstudio.com">
+            <input type="hidden" name="from_name" value="PressWorks Studio website">
+            <input type="hidden" name="redirect" value="https://pressworksstudio.com/thanks/">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <fieldset>
+              <legend>Name <span class="req" aria-hidden="true">*</span></legend>
+              <div class="row">
+                <label>First<input type="text" name="first_name" autocomplete="given-name" required></label>
+                <label>Last<input type="text" name="last_name" autocomplete="family-name" required></label>
+              </div>
+            </fieldset>
+            <label class="field-label">Email <span class="req" aria-hidden="true">*</span><input type="email" name="email" autocomplete="email" required></label>
+            <label class="field-label">Enquiry<textarea name="message" rows="6"></textarea></label>
+            <button class="btn btn-primary" type="submit">Submit <svg class="icon icon-sm" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          </form>
         </div>
-      </fieldset>
-      <label>Email <span aria-hidden="true">*</span><input type="email" name="email" required></label>
-      <label>Enquiry<textarea name="message" rows="6"></textarea></label>
-      <button type="submit">Submit</button>
-    </form>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="wrap">&copy; PressWorks Studio</div></footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/"><span class="brand-name">PressWorks <em>Studio</em></span></a>
+        <p>WordPress web design &amp; development, based in Australia.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/contact/">Price Guide</a>
+        <a href="/contact-2/">Contact</a>
+        <a href="mailto:pressworksstudio@gmail.com">pressworksstudio@gmail.com</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">&copy; PressWorks Studio</div>
+  </footer>
 </body>
 </html>

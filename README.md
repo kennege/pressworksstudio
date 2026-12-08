@@ -17,8 +17,9 @@ The pages keep the old WordPress URLs so existing links still work.
 
 Other files:
 
-- `style.css`: the one stylesheet for every page.
-- `images/`: logo and portfolio images.
+- `style.css`: the one stylesheet for every page. The brand colours are set once at the top as CSS variables (navy, rust and gold, taken from the logo).
+- `images/`: logo and portfolio images. `logo-mark.png` (header) and `logo-full.jpg` (home page) are trimmed copies of `logo.jpeg`.
+- `fonts/`: the two web fonts, Fraunces for headings and Inter for text, served from the site itself.
 - `CNAME`: tells GitHub Pages to serve the site at `pressworksstudio.com`. Do not delete it.
 - `.nojekyll`: tells GitHub Pages to publish the files as they are.
 - `robots.txt`, `sitemap.xml`: for search engines. Add any new page to `sitemap.xml`.
