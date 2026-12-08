@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65;color:#3a3a3a;background:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.site-header{border-bottom:1px solid #e5e5e5;background:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#1a1a1a;font-weight:600;font-size:1.2rem}
+.brand img{height:90px;width:auto;display:block}
+nav a{margin-left:20px;text-decoration:none;color:#3a3a3a}
+nav a:hover,nav a[aria-current=page]{color:#066aab;text-decoration:underline}
+main{padding-top:32px;padding-bottom:48px;min-height:60vh}
+h1,h2,h3{color:#1a1a1a;line-height:1.25}
+h2{margin-top:1.6em}
+a{color:#066aab}
+hr{border:0;border-top:1px solid #ddd;margin:2em 0}
+.media-text{display:grid;grid-template-columns:1fr 25%;gap:24px;align-items:center;margin-bottom:32px}
+.media-text img{width:100%;height:auto}
+@media(max-width:600px){.media-text{grid-template-columns:1fr}.media-text img{order:-1;max-width:220px}nav a{margin:0 16px 0 0}}
+.contact-form{max-width:520px;margin-top:24px}
+.contact-form label,.contact-form legend{display:block;font-weight:600;margin-bottom:14px}
+.contact-form fieldset{border:0;padding:0;margin:0}
+.contact-form .row{display:flex;gap:12px}.contact-form .row label{flex:1}
+.contact-form input[type=text],.contact-form input[type=email],.contact-form textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;font:inherit;border:1px solid rgba(0,0,0,.25);border-radius:3px}
+.contact-form button{background:#066aab;color:#fff;border:0;border-radius:3px;padding:10px 20px;font:inherit;cursor:pointer}
+.contact-form button:hover{background:#05588f}
+.hp{position:absolute;left:-9999px}
+.site-footer{border-top:1px solid #e5e5e5;padding:20px 0;color:#777;font-size:.9rem}
