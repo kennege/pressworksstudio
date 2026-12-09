@@ -12,6 +12,11 @@ The pages keep the old WordPress URLs so existing links still work.
 | `/portfolio/` | `portfolio/index.html` | Portfolio |
 | `/contact/` | `contact/index.html` | Price Guide |
 | `/contact-2/` | `contact-2/index.html` | Contact form |
+| `/services/` | `services/index.html` | Services overview |
+| `/services/wordpress-websites/`, `/services/woocommerce-stores/`, `/services/wordpress-maintenance/` | `services/<name>/index.html` | One page per service |
+| `/portfolio/burner-eyewear/`, `/portfolio/irupe-crochet/` | `portfolio/<name>/index.html` | Case studies |
+| `/blog/` | `blog/index.html` | Blog list |
+| `/blog/<post>/` | `blog/<post>/index.html` | Blog posts |
 | `/thanks/` | `thanks/index.html` | Shown after the contact form is sent |
 | any missing URL | `404.html` | Not found |
 
@@ -24,7 +29,9 @@ Other files:
 - `.nojekyll`: tells GitHub Pages to publish the files as they are.
 - `robots.txt`, `sitemap.xml`: for search engines. Add any new page to `sitemap.xml`.
 
-The header, menu and footer are copied into each page. To change the menu, edit it in every `index.html` and in `404.html`.
+The header, menu and footer are copied into each page.
+
+To add a blog post, copy an existing post folder under `blog/`, change the title, description, canonical URL, JSON-LD dates and text, then add a card for it on `blog/index.html` and a line in `sitemap.xml`. To change the menu, edit it in every `index.html` and in `404.html`.
 
 ## Editing
 
@@ -38,7 +45,7 @@ You can also edit a file straight on github.com with the pencil icon and commit 
 
 - Each page's `<head>` has its own title, meta description, canonical URL, Open Graph and Twitter tags. Keep the title under about 60 characters and the description under about 155.
 - The social preview image is `images/social-card.jpg` (1200 x 630).
-- Structured data (JSON-LD): the home page describes the business (`ProfessionalService`) and site; the Price Guide lists the three packages as offers; other pages have breadcrumbs. Update the prices there too if they change.
+- Structured data (JSON-LD): the home page describes the business (`ProfessionalService`) and site; the Price Guide lists the three packages as offers and its FAQ as `FAQPage` (keep the JSON-LD questions in step with the visible FAQ); service pages use `Service`, blog posts `BlogPosting`; every page has breadcrumbs. Update the prices there too if they change.
 - `sitemap.xml` lists the indexable pages. Add new pages to it and bump `<lastmod>` when a page changes. `/thanks/` and `404.html` are `noindex` and stay out of the sitemap.
 - Test changes with Google's Rich Results Test (https://search.google.com/test/rich-results) and watch Google Search Console.
 
