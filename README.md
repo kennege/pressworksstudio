@@ -34,6 +34,14 @@ The header, menu and footer are copied into each page. To change the menu, edit 
 
 You can also edit a file straight on github.com with the pencil icon and commit to `main`.
 
+## SEO
+
+- Each page's `<head>` has its own title, meta description, canonical URL, Open Graph and Twitter tags. Keep the title under about 60 characters and the description under about 155.
+- The social preview image is `images/social-card.jpg` (1200 x 630).
+- Structured data (JSON-LD): the home page describes the business (`ProfessionalService`) and site; the Price Guide lists the three packages as offers; other pages have breadcrumbs. Update the prices there too if they change.
+- `sitemap.xml` lists the indexable pages. Add new pages to it and bump `<lastmod>` when a page changes. `/thanks/` and `404.html` are `noindex` and stay out of the sitemap.
+- Test changes with Google's Rich Results Test (https://search.google.com/test/rich-results) and watch Google Search Console.
+
 ## Deploying
 
 GitHub Pages publishes the `main` branch from the repo root (Settings > Pages). Every push to `main` goes live within a minute or two. The Actions tab shows each deploy.
